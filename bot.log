@@ -1,0 +1,41 @@
+[2026-05-06 17:02:12,301] [WARNING] discord.client — PyNaCl is not installed, voice will NOT be supported
+[2026-05-06 17:02:12,301] [WARNING] discord.client — davey is not installed, voice will NOT be supported
+[2026-05-06 17:02:12,970] [INFO] QueueBot — Iniciando setup do bot...
+[2026-05-06 17:02:14,006] [INFO] QueueBot.Database — Índices MongoDB criados com sucesso.
+[2026-05-06 17:02:14,006] [INFO] QueueBot.Database — MongoDB conectado — banco: queue_bot
+[2026-05-06 17:02:14,007] [INFO] QueueBot — MongoDB inicializado.
+[2026-05-06 17:02:14,022] [INFO] QueueBot.Queue — Cog 'Queue' carregado.
+[2026-05-06 17:02:14,023] [INFO] QueueBot — Cog carregado: cogs.queue
+[2026-05-06 17:02:14,035] [INFO] QueueBot.Payment — Cog 'Payment' carregado.
+[2026-05-06 17:02:14,035] [INFO] QueueBot — Cog carregado: cogs.payment
+[2026-05-06 17:02:14,042] [INFO] QueueBot.Admin — Cog 'Admin' carregado.
+[2026-05-06 17:02:14,046] [INFO] QueueBot — Cog carregado: cogs.admin
+[2026-05-06 17:02:14,468] [INFO] QueueBot — Slash Commands sincronizados (global): 16 comandos
+[2026-05-06 17:02:17,223] [INFO] QueueBot — ==================================================
+[2026-05-06 17:02:17,223] [INFO] QueueBot — Queue Bot online!
+[2026-05-06 17:02:17,223] [INFO] QueueBot — Usuário: Queue Sys by Rede Gamer#0553 (ID: 1497389857495056455)
+[2026-05-06 17:02:17,224] [INFO] QueueBot — Servidores: 2
+[2026-05-06 17:02:17,224] [INFO] QueueBot — Latência: 139.5ms
+[2026-05-06 17:02:17,224] [INFO] QueueBot — ==================================================
+[2026-05-06 17:03:16,012] [INFO] QueueBot — Desligando Queue Bot...
+[2026-05-06 17:03:16,036] [INFO] QueueBot.Database — Conexão MongoDB encerrada.
+[2026-05-06 17:03:54,164] [INFO] QueueBot — Iniciando setup do bot...
+[2026-05-06 17:03:55,025] [INFO] QueueBot.Database — Índices MongoDB criados com sucesso.
+[2026-05-06 17:03:55,025] [INFO] QueueBot.Database — MongoDB conectado — banco: queue_bot
+[2026-05-06 17:03:55,026] [INFO] QueueBot — MongoDB inicializado.
+[2026-05-06 17:03:55,029] [INFO] QueueBot.Queue — Cog 'Queue' carregado.
+[2026-05-06 17:03:55,029] [INFO] QueueBot — Cog carregado: cogs.queue
+[2026-05-06 17:03:55,035] [INFO] QueueBot.Payment — Cog 'Payment' carregado.
+[2026-05-06 17:03:55,036] [INFO] QueueBot — Cog carregado: cogs.payment
+[2026-05-06 17:03:55,038] [INFO] QueueBot.Admin — Cog 'Admin' carregado.
+[2026-05-06 17:03:55,040] [INFO] QueueBot — Cog carregado: cogs.admin
+[2026-05-06 17:03:55,702] [INFO] QueueBot — Slash Commands sincronizados (global): 16 comandos
+[2026-05-06 17:03:58,167] [INFO] QueueBot — ==================================================
+[2026-05-06 17:03:58,168] [INFO] QueueBot — Queue Bot online!
+[2026-05-06 17:03:58,168] [INFO] QueueBot — Usuário: Queue Sys by Rede Gamer#0553 (ID: 1497389857495056455)
+[2026-05-06 17:03:58,168] [INFO] QueueBot — Servidores: 2
+[2026-05-06 17:03:58,168] [INFO] QueueBot — Latência: 140.4ms
+[2026-05-06 17:03:58,169] [INFO] QueueBot — ==================================================
+[2026-05-06 17:05:18,548] [INFO] QueueBot.Payment — Saldo ajustado: user=1219787450583486500 delta=R$100.00 novo_saldo=R$100.00 por admin=1219787450583486500
+[2026-05-06 17:05:58,682] [INFO] QueueBot.Database — Fila criada: 0DA45CE8BFA2 (guild=1364315218187911290, max=2)
+[2026-05-06 17:05:58,983] [INFO] QueueBot.Queue — Fila criada: 0DA45CE8BFA2 por 1219787450583486500
